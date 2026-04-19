@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Mahily Marisol 🩵</title>
+
+<style>
+body{
+margin:0;
+background:black;
+color:white;
+font-family:Arial;
+text-align:center;
+overflow:hidden;
+}
+
+h1{
+margin-top:60px;
+}
+
+img{
+width:260px;
+border-radius:20px;
+margin-top:20px;
+box-shadow:0 0 25px #00cfff;
+}
+
+button{
+padding:18px 35px;
+font-size:22px;
+background:#00cfff;
+border:none;
+border-radius:20px;
+color:white;
+cursor:pointer;
+margin-top:30px;
+}
+
+.carta{
+display:none;
+background:#111;
+width:80%;
+margin:40px auto;
+padding:25px;
+border-radius:20px;
+box-shadow:0 0 25px #00cfff;
+font-size:20px;
+line-height:1.6;
+animation:aparecer 2s;
+}
+
+.corazon{
+position:absolute;
+animation:subir 6s linear infinite;
+}
+
+@keyframes aparecer{
+from{opacity:0;transform:scale(0.8);}
+to{opacity:1;}
+}
+
+@keyframes subir{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<h1>Feliz cumpleaños MAHILY MARISOL 🎂🩵</h1>
+
+<img src="foto.jpeg">
+
+<p>Hoy es tu día… pero quiero decirte algo más importante.</p>
+
+<button onclick="abrirCarta()">💌 Abrir carta</button>
+
+<div class="carta" id="carta">
+Feliz cumpleaños, mi vida!
+
+Hoy es un día para celebrar que existes y que el mundo es un lugar mucho más brillante desde que tú estás en él. A veces doy por sentado lo afortunado que soy, pero en fechas como hoy me detengo a pensar en todo lo que hemos pasado y en lo mucho que me has ayudado a crecer. Gracias por ser esa persona que me entiende sin que tenga que decir una palabra, por tu paciencia infinita y por la forma en que haces que hasta los días más grises se sientan especiales.
+
+Me encanta la mujer en la que te has convertido y la que sigues construyendo cada día; tu determinación y tu corazón son las cosas que más admiro de ti. Mi único deseo para este nuevo año de vida es que seas inmensamente feliz, que sigas persiguiendo eso que te apasiona y que nunca olvides lo mucho que vales.
+
+Prometo estar a tu lado para celebrar tus victorias, para apoyarte en los momentos difíciles y para recordarte, cada mañana, que eres lo mejor que me ha pasado. Disfruta mucho de tu día, ríe hasta que te duela la cara y déjate consentir, porque si alguien se merece el universo entero, esa eres tú.
+
+Te amo hoy, mañana y en cada aventura que nos falte por vivir. ¡Felicidades, hermosa!" 🩵
+</div>
+
+<audio id="music">
+<source src="gracias a ti.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+function abrirCarta(){
+document.getElementById("carta").style.display="block";
+document.getElementById("music").play();
+}
+
+function corazones(){
+let h=document.createElement("div");
+h.className="corazon";
+h.innerHTML="🩵";
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(20+Math.random()*25)+"px";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),6000);
+}
+
+setInterval(corazones,400);
+
+</script>
+
+</body>
+</html>
